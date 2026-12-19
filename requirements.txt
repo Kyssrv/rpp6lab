@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+strawberry-graphql[fastapi]
+sqlalchemy[asyncio]
+asyncpg
